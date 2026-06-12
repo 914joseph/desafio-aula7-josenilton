@@ -1,0 +1,8 @@
+﻿aws : 
+No linha:1 caractere:1
++ aws ec2 get-console-output --instance-id $instanceId --output text 2> ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+aws: [ERROR]: 'charmap' codec can't encode character '\u2192' in position 17531: character maps to <undefined>
